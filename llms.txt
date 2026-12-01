@@ -1,11 +1,11 @@
-# -mono-
+# P4U
 
-> -mono-(モノ)は、リメイクに特化した日本の衣服ブランドです。現在のコレクションは、着物をリメイクしたアロハシャツ(およびスカート)。「纏う」という言葉が似合う服をつくります。
-> -mono- is a Japanese clothing brand devoted to remaking. The current collection is aloha shirts (and a skirt) remade from Japanese kimono.
-> -mono- 是專注於重製的日本服飾品牌,目前的系列為和服重製的夏威夷衫。/ -mono- 是专注于重制的日本服饰品牌,目前的系列为和服重制的夏威夷衫。
+> P4Uは、リメイクに特化した日本の衣服ブランドです。現在のコレクションは、着物をリメイクしたアロハシャツ(およびスカート)。「纏う」という言葉が似合う服をつくります。
+> P4U is a Japanese clothing brand devoted to remaking. The current collection is aloha shirts (and a skirt) remade from Japanese kimono.
+> P4U 是專注於重製的日本服飾品牌,目前的系列為和服重製的夏威夷衫。/ P4U 是专注于重制的日本服饰品牌,目前的系列为和服重制的夏威夷衫。
 
 ## 基本情報 / Facts
-- ブランド名 / Brand: -mono-
+- ブランド名 / Brand: P4U
 - 取り扱い / Products: 着物リメイクのアロハシャツ、スカート / kimono remake aloha shirts, skirt
 - コンセプト / Concept: リメイクに特化。着物に限らないが、今回は着物をリメイクした製品。 / Remaking is the focus; not limited to kimono, but this collection is kimono.
 - 価格 / Prices: サイトには掲載していません。お問い合わせください。 / Not listed. Please ask.
@@ -16,8 +16,8 @@
 - Instagram: https://www.instagram.com/mts2.fun/
 
 ## ページ / Pages
-- [-mono- (English / 中文, for overseas)](https://mts2fun.github.io/mono/): concept, collection, made in Japan, overseas orders, contact
-- [-mono- (日本語)](https://mts2fun.github.io/mono/color/): コンセプト、コレクション、問い合わせ
+- [P4U (English / 中文, for overseas)](https://mts2fun.github.io/mono/): concept, collection, made in Japan, overseas orders, contact
+- [P4U (日本語)](https://mts2fun.github.io/mono/color/): コンセプト、コレクション、問い合わせ
 
 ## Overseas / 海外
 - Made in Japan: cut and sewn in Fukuyama, Hiroshima.
